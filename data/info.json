@@ -1,0 +1,55 @@
+{
+  "name": "eto – Café Bar Lounge",
+  "tagline": "Sensually Appointed Cozy Lounge & Street Café",
+  "description": "Welcome to eto, Berlin's hidden gem in Neukölln. Open 24 hours, we are your perfect destination for morning coffee, afternoon relaxation, or late-night cocktails. Our sensually appointed lounge offers a warm, inviting atmosphere where you can enjoy premium drinks, specialty cocktails, and authentic Berlin café culture.",
+  "contact": {
+    "phone": "030 68053085",
+    "phoneFormatted": "+49 30 68053085",
+    "email": "",
+    "address": {
+      "street": "Karl-Marx-Straße 210",
+      "postalCode": "12051",
+      "city": "Berlin",
+      "country": "Deutschland"
+    }
+  },
+  "hours": {
+    "type": "24/7",
+    "display": "Open 24 Hours Daily",
+    "days": {
+      "monday": "00:00 - 24:00",
+      "tuesday": "00:00 - 24:00",
+      "wednesday": "00:00 - 24:00",
+      "thursday": "00:00 - 24:00",
+      "friday": "00:00 - 24:00",
+      "saturday": "00:00 - 24:00",
+      "sunday": "00:00 - 24:00"
+    }
+  },
+  "features": [
+    "24-Hour Service",
+    "Outdoor Seating",
+    "Cocktail Bar",
+    "Private Events",
+    "Catering Available",
+    "Smoking Permitted",
+    "Street Café Atmosphere",
+    "Sports Broadcasts"
+  ],
+  "payment": {
+    "cash": true,
+    "card": false,
+    "note": "Cash only"
+  },
+  "services": {
+    "privateEvents": true,
+    "catering": true,
+    "description": "Available for birthdays, corporate events, and special occasions upon request"
+  },
+  "location": {
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20Bar%20Lounge%20Eto&query_place_id=ChIJjexirp9PqEcRrizrkozZRC0",
+    "placeId": "ChIJjexirp9PqEcRrizrkozZRC0",
+    "neighborhood": "Neukölln",
+    "transport": "U-Bahn Karl-Marx-Straße"
+  }
+}

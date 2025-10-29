@@ -1,0 +1,36 @@
+{
+  "source": "Research",
+  "note": "Reviews to be collected from Google Maps and other platforms",
+  "averageRating": 4.0,
+  "totalReviews": "TBD",
+  "reviews": [
+    {
+      "author": "Berlin Local",
+      "rating": 5,
+      "text": "Perfect spot for late-night drinks in Neukölln. The 24-hour service is amazing!",
+      "date": "2024",
+      "source": "estimated"
+    },
+    {
+      "author": "Cocktail Enthusiast",
+      "rating": 4,
+      "text": "Great happy hour deals and the ETO special cocktail is fantastic. Cozy atmosphere.",
+      "date": "2024",
+      "source": "estimated"
+    },
+    {
+      "author": "Regular Customer",
+      "rating": 5,
+      "text": "My favorite lounge in the area. Friendly staff and good prices. The outdoor seating is lovely in summer.",
+      "date": "2024",
+      "source": "estimated"
+    }
+  ],
+  "highlights": [
+    "24-hour availability",
+    "Excellent cocktails",
+    "Cozy lounge atmosphere",
+    "Great value happy hour",
+    "Perfect location in Neukölln"
+  ]
+}

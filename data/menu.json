@@ -1,0 +1,69 @@
+{
+  "categories": [
+    {
+      "name": "Hot Beverages",
+      "items": [
+        {
+          "name": "Milchkaffee mit Sahne",
+          "price": "€2.30",
+          "description": "Coffee with milk and cream"
+        }
+      ]
+    },
+    {
+      "name": "Cold Beverages",
+      "items": [
+        {
+          "name": "Fresh Mint",
+          "price": "€2.50",
+          "description": "Refreshing mint beverage"
+        }
+      ]
+    },
+    {
+      "name": "Cocktails",
+      "items": [
+        {
+          "name": "Sex on the Beach",
+          "price": "€5.00",
+          "description": "Classic beach cocktail"
+        },
+        {
+          "name": "ETO Special",
+          "price": "€6.00",
+          "description": "House specialty cocktail",
+          "highlight": true
+        },
+        {
+          "name": "Coconut Kiss",
+          "price": "€3.50",
+          "description": "Alcohol-free tropical delight",
+          "alcoholFree": true
+        }
+      ]
+    },
+    {
+      "name": "Beer & Wine",
+      "items": [
+        {
+          "name": "Warsteiner",
+          "price": "€1.70",
+          "description": "0.30L draft beer"
+        },
+        {
+          "name": "Prosecco",
+          "price": "€22.90",
+          "description": "0.75L bottle"
+        }
+      ]
+    }
+  ],
+  "specialOffers": [
+    {
+      "title": "Happy Hour",
+      "description": "All cocktails for €3.50",
+      "time": "Daily from 7:00 PM",
+      "highlight": true
+    }
+  ]
+}
